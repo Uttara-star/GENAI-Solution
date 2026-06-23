@@ -26,6 +26,3 @@ def create_recommendation_agent():
         tools=[benchmark_tool],
         system_prompt=RECOMMENDATION_AGENT_PROMPT,
     )
-
-
-recommendation_agent = create_recommendation_agent()

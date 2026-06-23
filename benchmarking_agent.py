@@ -29,6 +29,3 @@ def create_benchmarking_agent():
         tools=[benchmark_tool],
         system_prompt=BENCHMARKING_AGENT_PROMPT,
     )
-
-
-benchmarking_agent = create_benchmarking_agent()
